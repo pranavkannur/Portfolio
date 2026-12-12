@@ -1,0 +1,30 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# impeccable local-only overrides (commit PRODUCT.md, DESIGN.md, .impeccable/config.json, .impeccable/surfaces/, .impeccable/design.json)
+.impeccable.*
+
+.specs.init
+.DESIGN.md
