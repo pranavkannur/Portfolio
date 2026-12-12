@@ -26,5 +26,4 @@ next-env.d.ts
 # impeccable local-only overrides (commit PRODUCT.md, DESIGN.md, .impeccable/config.json, .impeccable/surfaces/, .impeccable/design.json)
 .impeccable.*
 
-.specs.init
-.DESIGN.md
+specs.init
